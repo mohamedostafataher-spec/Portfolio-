@@ -1,0 +1,27 @@
+# Mohamed Mostafa Taher Salem
+
+> AI video creator and digital marketing specialist in Cairo, Egypt. I make AI video ads, reels and SOSTAC marketing plans for Egyptian brands in Egyptian Arabic, and I build and run my own web and app projects.
+
+Final-year geography student at Capital University (graduating 2027) and a Digital Marketing graduate of DEPI (Digital Egypt Pioneers Initiative, MCIT). I work with generative AI video tools, CapCut and Canva, and I plan with the SOSTAC framework. Based in Cairo; available for remote work.
+
+## Case studies
+- [Sulta](https://mohamedmostafa-one.vercel.app/work/sulta/): an Arabic-first online store for women's cotton pajamas, selling in Saudi Arabia and the Gulf. Built and run by me with React, TypeScript and Supabase.
+- [Nilogram](https://mohamedmostafa-one.vercel.app/work/nilogram/): an Egyptian social app where a letter leaves the Nile as a papyrus and travels to another country. Flutter and Supabase; Android APK and a web version.
+- [Ustamatch](https://mohamedmostafa-one.vercel.app/work/ustamatch/): a marketplace app for home finishing and maintenance craftsmen in Egypt, with the price agreed before the work starts. Flutter and Appwrite.
+- [Tafseela](https://mohamedmostafa-one.vercel.app/work/tafseela/): a custom-fit clothing brand; my part is content, SEO and the ad films, with a team of six.
+- [AI video campaigns](https://mohamedmostafa-one.vercel.app/work/ai-video-campaigns/): nine independent concept campaigns for Egyptian brands, each with a film, a carousel and a SOSTAC plan.
+
+## Main page
+- [Portfolio](https://mohamedmostafa-one.vercel.app/): services and packages, featured work, apps, live projects, the YouTube channel, FAQ and contact.
+
+## Contact
+- WhatsApp: +20 111 009 5403
+- Email: mohamedostafataher@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mohamed-mostafa-2a00993b8
+- YouTube: https://www.youtube.com/@mohamedmostafacreative
+- Instagram: https://www.instagram.com/mohamedostafa5
+
+## Optional
+- [Executive portfolio PDF](https://mohamedmostafa-one.vercel.app/documents/Mohamed_Taher_Executive_Portfolio.pdf)
+- [Sulta store](https://sulta.vercel.app/)
+- [Nilogram APK](https://nilo-dl.vercel.app/)
